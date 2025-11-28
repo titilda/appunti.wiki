@@ -1,0 +1,54 @@
+# Note structure
+
+Here on TiTilda we support _pandoc-flavour_ markdown along with a set of custom extension (read that as "client-side rendered stuff") to make notes able to include diagrams, callouts, collapsible paragraphs and more (coming in the future).
+
+Due to how this repository is structured, a few precautions must be used when writing, for example, links between notes. See below for more information.
+
+## Metadata
+
+All the notes must start with some metadata. An example is shown:
+
+```
+---md
+title: "Title"
+author:
+- "Name Surname"
+- "Name Surname"
+---
+```
+
+This metadata will be shown near the footer of the page. It was once needed to also manually update the "last modified" date: it is not needed anymore as the "last commit" date of the file is used.
+
+## Headings and TOC
+
+When the notes are rendered, a table of contents (TOC) is automatically generated: any manually updated TOC will be redundant and useless.
+
+The TOC is generated starting from all the headings in the file. To each heading, a "link" icon is automatically added. That icon functions as an hyperlink to the associated heading so that it is possible to have a link to specific parts of each note.
+
+## Custom extensions
+
+A number of customized sections can be used to make notes more dynamic and readable. Here follows a list of the ones that can be used in this repository.
+
+### Diagrams
+
+All the diagrams supported by mermaid are automatically supported by us. To include a diagram, use a code block and specify `mermaid` as the language.
+
+    ```mermaid
+
+    ```
+
+### Callouts
+
+### Collapsible paragraphs
+
+### Image caption
+
+Alt text used for images is also used to display a caption under the same image. The syntax used is the standard markdown syntax.
+
+```md
+![Caption](link/to/image.png)
+```
+
+## Precautions
+
+
