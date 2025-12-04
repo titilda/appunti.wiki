@@ -39,7 +39,25 @@ All the diagrams supported by mermaid are automatically supported by us. To incl
 
 ### Callouts
 
+Callouts can be added in the nodes using fenced divs. Five different types of callouts have been defined (for the time being) with different colors, one for each type, in order to keep styling consistent across all the notes.
+
+```md
+::: {.callout .callout-<type> title="callout title"}
+Callout content
+:::
+```
+
+The five types of callout are `.callout-definition`, `.callout-example`, `.callout-note`, `.callout-property` and `.callout-theorem`.
+
 ### Collapsible paragraphs
+
+Collapsible paragraphs are a section (that is collapsed by default) that can be expanded with a click by the user. Fenced divs are used to insert collapsible paragraphs.
+
+```md
+::: {.collapsible title="Collapsible title"}
+Collapsible content
+:::
+```
 
 ### Image caption
 
@@ -49,6 +67,8 @@ Alt text used for images is also used to display a caption under the same image.
 ![Caption](link/to/image.png)
 ```
 
+Inline markdown, katex and html are all supported inside the alt text.
+
 ## Precautions
 
-
+- When adding links between notes, use the `.html` extension instead of `.md`, otherwise the lino wont work once the notes are rendered and displayed on a web browser.
