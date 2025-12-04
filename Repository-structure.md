@@ -10,7 +10,7 @@ On each push to the main branch of the repository, a GitHub action will be trigg
 - index page is updated to include all the new notes;
 - everything is deployed on GitHub pages.
 
-This repository uses pandoc both to convert markdown to HTML and as a template engine to place the produced HTML into a standardized page that will be the same for all the notes. Fore more information about the structure of the markdown files containing the body of the notes, see TODO.
+This repository uses pandoc both to convert markdown to HTML and as a template engine to place the produced HTML into a standardized page that will be the same for all the notes. Fore more information about the structure of the markdown files containing the body of the notes, see [here](https://github.com/titilda/appunti/wiki/Note-structure).
 
 To produce the main `index.html` landing page, we use a _nastro adesivo_ approach that basically consists in using find&replace to write the list of all the available notes programmatically into the file.
 
