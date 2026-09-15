@@ -8,8 +8,8 @@ Due to how this repository is structured, a few precautions must be used when wr
 
 All the notes must start with some metadata. An example is shown:
 
-```
----md
+```md
+---
 title: "Title"
 author:
 - "Name Surname"
@@ -24,6 +24,18 @@ This metadata will be shown near the footer of the page. It was once needed to a
 When the notes are rendered, a table of contents (TOC) is automatically generated: any manually updated TOC will be redundant and useless.
 
 The TOC is generated starting from all the headings in the file. To each heading, a "link" icon is automatically added. That icon functions as an hyperlink to the associated heading so that it is possible to have a link to specific parts of each note.
+
+## Banners
+
+It is possible to add wikipedia-style banners to notes. It is enough to add this snippet into the metadata, toggling `true`/`false` as needed. Omitting an entry is equivalent to setting it as `false`.
+
+```md
+banners:
+  wip: true
+  abandoned: true
+  incomplete: true
+  stub: true
+```
 
 ## Custom extensions
 
