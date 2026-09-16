@@ -35,7 +35,10 @@ banners:
   abandoned: true
   incomplete: true
   stub: true
+  styling_issues: "..."
 ```
+
+The `styling_issues` entry is used to display a styling issue warn. It is a string parameter, not a boolean. The string is displayed in the banner.
 
 ## Custom extensions
 
